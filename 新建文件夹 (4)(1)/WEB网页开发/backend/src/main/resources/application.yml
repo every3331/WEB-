@@ -1,0 +1,24 @@
+server:
+  port: 3100
+
+spring:
+  application:
+    name: dongjian-server
+  threads:
+    virtual:
+      enabled: true
+  mvc:
+    async:
+      request-timeout: 180000
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: false
+  web:
+    resources:
+      static-locations: classpath:/static/
+      add-mappings: true
+
+logging:
+  level:
+    root: INFO
+    com.dongjian: INFO
